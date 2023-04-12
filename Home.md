@@ -5,3 +5,5 @@
 [Class 4 - Ubuntu Linux](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-4-reading-notes)
 
 [Class 5 - Linux Command Line Basics](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-5--Linux-Command-Line-for-Beginners-notes)
+
+[Class 6 - SOHO Networking](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-6-SOHO-Networking)
