@@ -1,3 +1,4 @@
+Understanding what the intricacies of the Bios will allow us to better understand the process a computer goes through at startup and the potential changes we can make to customize a system upon startup. 
 1. What is the BIOS?
 * Basic Input Output System
 * Loads the OS into RAM during startup
@@ -16,3 +17,7 @@
 * Volatile critical data storage for startup
 5. What is the CMOS battery?
 * Battery used to power the CMOS to retain its data when power is removed from the computer
+
+## Things I want to know more about
+Other errors that can occur from a faulty, or bad, CMOS battery besides checksum error.
+how you know if your CMOS itself has failed or if it has other errors.
