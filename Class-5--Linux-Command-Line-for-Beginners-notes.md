@@ -1,3 +1,5 @@
+Having a good understanding of how to work from a command line will allow us to work more effectively and efficiently. Starting with the basics in this section of navigating files will help build a solid foundation of new skills to benefit us in the future.
+
 1. Explain the terms “shell”, “terminal”, “cli”, and “command prompt”. Why are these still used today, when we have graphical interfaces?
 * All these terms are the most common synonyms for the terminal.
 * Any of these can be searched in the activities item to find the terminal launcher.
@@ -14,3 +16,4 @@
 4. Explain what Linux is, using anything except English.
 *
 ## Things I'd like to know more about
+How to work from the command line using git to better interact with Github.
