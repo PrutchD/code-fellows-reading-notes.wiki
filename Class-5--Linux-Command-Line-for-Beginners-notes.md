@@ -14,6 +14,16 @@ Having a good understanding of how to work from a command line will allow us to 
 * '~'- shortcut referring to user's home directory
 * '/'- 
 4. Explain what Linux is, using anything except English.
-*
+* pwd
+* ls
+* mkdir
+* cd
+* mv
+* grep
+* cat
+* ssh
+* scp
+* sudo
+* etc...
 ## Things I'd like to know more about
 How to work from the command line using git to better interact with Github.
