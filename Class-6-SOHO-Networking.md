@@ -26,3 +26,4 @@ As we are still working in the fundamentals of tech this section will guide us t
 * To address security vulnerabilities.
 
 ## Things I want to know more about
+The differences between core routers, edge routers, VPN routers, their different applications and why to select each one.
