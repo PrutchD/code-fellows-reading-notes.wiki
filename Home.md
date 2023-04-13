@@ -1,5 +1,7 @@
 # Welcome to the code-fellows-reading-notes wiki!
 
+[Class 1 - What is a computer](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-1-What-is-a-Computer)
+
 [Class 3 - BIOS CMOS](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-3-reading-notes)
 
 [Class 4 - Ubuntu Linux](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-4-reading-notes)
