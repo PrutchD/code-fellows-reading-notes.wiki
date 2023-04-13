@@ -1,5 +1,7 @@
 # Welcome to the code-fellows-reading-notes wiki!
 
+### Ops 102
+
 [Class 1 - What is a computer](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-1-What-is-a-Computer)
 
 [Class 2 - Build a Computer](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-2-Build-a-computer)
