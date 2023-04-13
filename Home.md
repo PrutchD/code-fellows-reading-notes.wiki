@@ -8,7 +8,7 @@
 
 [Class 3 - BIOS CMOS](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-3-BIOS-CMOS)
 
-[Class 4 - Ubuntu Linux](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-4-reading-notes)
+[Class 4 - Ubuntu Linux](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-4-Ubuntu-Linux-notes)
 
 [Class 5 - Linux Command Line Basics](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-5--Linux-Command-Line-for-Beginners-notes)
 
