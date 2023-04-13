@@ -15,3 +15,5 @@
 [Class 6 - SOHO Networking](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-6-SOHO-Networking)
 
 [Class 7 - Network Connectivity](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-7-Network-Connectivity)
+
+[Class 8 - Virtualization of Windows OS](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-8-Virtualization-of-Windows-OS)
