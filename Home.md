@@ -6,7 +6,7 @@
 
 [Class 2 - Build a Computer](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-2-Build-a-computer)
 
-[Class 3 - BIOS CMOS](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-3-reading-notes)
+[Class 3 - BIOS CMOS](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-3-BIOS-CMOS)
 
 [Class 4 - Ubuntu Linux](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-4-reading-notes)
 
