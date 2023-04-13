@@ -13,3 +13,5 @@
 [Class 5 - Linux Command Line Basics](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-5--Linux-Command-Line-for-Beginners-notes)
 
 [Class 6 - SOHO Networking](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-6-SOHO-Networking)
+
+[Class 7 - Network Connectivity](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-7-Network-Connectivity)
