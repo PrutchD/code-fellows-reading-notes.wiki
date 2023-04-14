@@ -17,3 +17,5 @@
 [Class 7 - Network Connectivity](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-7-Network-Connectivity)
 
 [Class 8 - Virtualization of Windows OS](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-8-Virtualization-of-Windows-OS)
+
+[Class 9 - Command Line Interface](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-9-Command-Line-Interface)
