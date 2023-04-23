@@ -22,4 +22,4 @@
 
 ### Ops 201
 
-[Class 1 -Backing Up Your System](https://github.com/PrutchD/code-fellows-reading-notes.wiki.git)
+[Class 1 -Backing Up Your System](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-1-Backup-your-System)
