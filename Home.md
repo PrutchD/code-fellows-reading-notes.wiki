@@ -23,3 +23,5 @@
 ### Ops 201
 
 [Class 1 -Backing Up Your System](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-1-Backup-your-System)
+
+[Class 2 -Dev-Tools](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-2-Dev-Tools)
