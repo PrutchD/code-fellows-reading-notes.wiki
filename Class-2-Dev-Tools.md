@@ -1,3 +1,6 @@
 As it has been discussed that we will be writing scripts down the road in our studdies we will need a source code editor to write, edit, maintain and test the code. GitHub will allow us to store the code in a repository and utilize the code we write, even deploy it if need be.
 
 To put this simply VS code allows you to create code and edit it. You can test it and make sure it is sound hopefully without bugs. It allows you to edit and make changes as needed to write any programs you need. GitHub is an online repository which allows you to save the code you have written along with any associated notes and files. From GitHub you can deploy your code and use it, submit changes and updates, store different versions ( i.e. a restore point before certain changes). it amazes me the options they have. I have some experience with GitHub, but my previous role I gained experience with BitBucket, which is Microsofts version of the same thing.
+
+##Things I want to KNow more about:
+How to use Git Bash more effectively to commit codes and utilize branching.
