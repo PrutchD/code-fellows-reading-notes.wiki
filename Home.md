@@ -29,3 +29,5 @@
 [Class 3 - Issue Tracking System](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-3-Issue-Tracking-System)
 
 [Class 4 - Troubleshooting Techniques](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-4-Troubleshooting-Techniques)
+
+[Class 5 - Windows Command Line Tools](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-5-Windows-Command-Line-Tools)
