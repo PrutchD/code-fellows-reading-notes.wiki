@@ -31,3 +31,5 @@
 [Class 4 - Troubleshooting Techniques](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-4-Troubleshooting-Techniques)
 
 [Class 5 - Windows Command Line Tools](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-5-Windows-Command-Line-Tools)
+
+[Class6 - Windows Security Center](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-6-Windows-Security-Center)

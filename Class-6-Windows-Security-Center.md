@@ -1,0 +1,6 @@
+Windows Defender Security Center is a great tool to havein our toolbox. This application has a lot of useful tools all im one place, incuding; Virus and Threat protection, Device Performance and Health, Firewall and Network protection, App and Browser control and Family options.ALl of these tools will help us be better at mitigating or locating potential problems by checking the performance and health to determine if we have any issues that need resolution such as a driver issue, or even limiting the access and use of certain aspects of the system if we happen to be setting up a profesional network where they want to restrict browsing access.
+
+I have a little experience using Windows Defender Security Center. In the past I have used the Family options to limit the time and acces my son had to certain things because of his age. I have also reset these settings as he has gotten older. I often run the Device performance and health scan to keep tabs of my battery status to make sure it is not in need of replacement. I use this feature to check for any issues with the drivers and get them resolved quickly with the hardware troubleshooter so they do not escalate into something larger and become a headache.
+
+## Things I want to Know More About
+More about the Logs in the Windows Event Viewer and how to read deeper into their meaning.
