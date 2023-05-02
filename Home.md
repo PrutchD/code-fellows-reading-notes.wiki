@@ -32,4 +32,6 @@
 
 [Class 5 - Windows Command Line Tools](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-5-Windows-Command-Line-Tools)
 
-[Class6 - Windows Security Center](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-6-Windows-Security-Center)
+[Class 6 - Windows Security Center](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-6-Windows-Security-Center)
+
+[Class 7 - OS Upgrade and Remote Access](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-7-OS-Upgrade-and-Remote-Access)
