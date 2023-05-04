@@ -38,4 +38,4 @@
 
 [Class 8 - System Log Analysis Registry Control Panel](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-8-System-Log-Analysis-Registry-Control-Panel)
 
-[Class 9 - Workstation Deployment SOP](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-9-SWorkstation-Deployment-SOP)
+[Class 9 - Workstation Deployment SOP](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-9-Workstation-Deployment-SOP)
