@@ -40,4 +40,4 @@
 
 [Class 9 - Workstation Deployment SOP](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-9-Workstation-Deployment-SOP)
 
-[Class 10 - Imaging, Backup and Recovery](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-1-Imaging-Backup-and-Recovery)
+[Class 10 - Imaging, Backup and Recovery](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-10-Imaging-Backup-and-Recovery)
