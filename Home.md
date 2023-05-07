@@ -41,3 +41,5 @@
 [Class 9 - Workstation Deployment SOP](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-9-Workstation-Deployment-SOP)
 
 [Class 10 - Imaging, Backup and Recovery](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-10-Imaging-Backup-and-Recovery)
+
+[Class 11 - Data Restoration, Startup Repair and Secure Disposal](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-11-Data-Restoration-Startup-Repair-and-Secure-Disposal)
