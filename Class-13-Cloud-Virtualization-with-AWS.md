@@ -1,0 +1,6 @@
+We have been working with virtual machinws on a very local scale utilizing our lab kits. EC2 is amazons cloud virtualization platform which allows virtualization on a much larger global scale. 
+
+Basically Amazon has created EC2 platform that allows it to be used as a hypervisor by anyone to utilize Amazons hardware as the base of thier system. None of this would be possible without virtualization. I have experience with my previous company utilizing Microsoft's Azure service. Our company site was hosted virtually on their laaS service. This is an amazing service to offer because instead of requiring every company to host their own page locally rand needing to purchase their own hardware, software and storage space, it is now all shared, or simply rented space. These services save companies the cost of all of these things as well as time by being made available to everyone, for a price of course. 
+
+### Things I want to know more about
+The details of the security measures involved with running a platform on this large of a scale and how they keep all the data secure for every virtual system.
