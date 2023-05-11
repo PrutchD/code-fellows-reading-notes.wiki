@@ -47,3 +47,5 @@
 [Class 12 - Virtualizing a Router with pfSense](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-12-Virtualizing-a-Router-with-pfSense)
 
 [Class 13 - Cloud Virtualization with AWS](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-13-Cloud-Virtualization-with-AWS)
+
+[Class 14 - Malware Remediation Tools and Techniques](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-14-Malware-Remediation-Tools-and-Techniques)
