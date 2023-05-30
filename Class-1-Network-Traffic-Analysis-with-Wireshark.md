@@ -30,3 +30,6 @@ What Is Wireshark and How Is It Used?
     - Filtering: Allows you to filter the data so you can view what youwant rather than combing through all of it.
     - Visualization: Lets you visualize conversations and network streams.
     - Wireshark can help to understand network traffic, how communication occurs under certain protocols, and when issues occur where things went wrong. 
+
+### Things I want to know more about:
+more specifics about each layer and how the pass the data.
