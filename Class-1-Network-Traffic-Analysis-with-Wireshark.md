@@ -1,4 +1,4 @@
-
+Understanding the layers of a network can help us find where issues occur. It will give us better insight and direction towards figuring out a solution to implement for resolution.
 
 Layers of OSI Model:
 1. What does “OSI” stand for?
