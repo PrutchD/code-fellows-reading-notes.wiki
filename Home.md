@@ -53,3 +53,5 @@
 [Class 14.1 Psychological Safety](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-14.1-Psychological-Safety)
 
 ## Ops 301
+
+[Class 1 - Network Traffic Analysis with Wireshark](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-1-Network-Traffic-Analysis-with-Wireshark)
