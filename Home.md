@@ -55,3 +55,5 @@
 ## Ops 301
 
 [Class 1 - Network Traffic Analysis with Wireshark](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-1-Network-Traffic-Analysis-with-Wireshark)
+
+[Class 2 Network Scanning with NMAP](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-2-Network-Scanning-with-NMAP)
