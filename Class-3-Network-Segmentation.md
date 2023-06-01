@@ -14,6 +14,7 @@ CIDR Block Notation Explained in 2 Minutes
     - The number of bits that are part of the network address, starting from the first octet of the IP address.
 5. How many IP addresses are in the CIDR block 10.0.0.0/24?
     - Only the last octet is available so 4th octet 0-255 for a total of 256 available IP addresses.
+    - Technically it is only 254 because 0 and 255 are reserved.
 
 What Is Network Segmentation and Why It Matters?
 
