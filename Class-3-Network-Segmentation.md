@@ -11,7 +11,7 @@ CIDR Block Notation Explained in 2 Minutes
     - 0-255
     - all 4 octets add up to 32 bits
 4. What does the final digit after the “/” represent in an IPv4 address?
-    - Subnet amsk, how many bits are allowed  in the mask.
+    - The number of bits that are part of the network address, starting from the first octet of the IP address.
 5. How many IP addresses are in the CIDR block 10.0.0.0/24?
     - Only the last octet is available so 4th octet 0-255 for a total of 256 available IP addresses.
 
