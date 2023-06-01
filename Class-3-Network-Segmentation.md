@@ -1,3 +1,5 @@
+Network segmentation is another layer of security within a network. By dividing larger networks into smaller sub-divisions it is possible to prevent the spread of a malicious attack. Segments can even create blockers past firewalls that could deter an attacker from reverting their progress to try different avenues in order to find an easier target. Understanding this will allow us to create a better more secure system.
+
 CIDR Block Notation Explained in 2 Minutes
 
 1. What is CIDR notation? a CIDR block?
