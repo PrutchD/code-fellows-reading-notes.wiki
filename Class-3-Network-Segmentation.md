@@ -1,0 +1,28 @@
+CIDR Block Notation Explained in 2 Minutes
+
+1. What is CIDR notation? a CIDR block?
+    - CIDR notation is a representation of CIDR blocks.
+    - CIDR blocks are a range of IP addresses.
+2. How many octets are found in an IPv4 address?
+    - 4
+3. Setting binary aside and using the decimal system, what is the range of numbers found in an octet?
+    - 0-255
+    - all 4 octets add up to 32 bits
+4. What does the final digit after the “/” represent in an IPv4 address?
+    - Subnet amsk, how many bits are allowed  in the mask.
+5. How many IP addresses are in the CIDR block 10.0.0.0/24?
+    - Only the last octet is available so 4th octet 0-255 for a total of 256 available IP addresses.
+
+What Is Network Segmentation and Why It Matters?
+
+1. In your own words, describe network segmentation.
+    - Dividing different parts of a network into zones using bridges, switches or routers.
+2. Network segmentation isn’t important as long as the network is using a well configured firewall. Do you agree? Why or why not?
+    - I disagree because firewalls can't handle every threat. Malicious actors are changing tactics all the time and firewalls could become outdated and useless. Having anetwork segmented increases security and puts other walls in place to prevent attacks from reaching an entire system.
+3. What is a screened subnet?
+    - Public facing subnets such as websites for public use. These should be kept separate from internal segments to prevent malicious or inadvertent exposure.
+4. Cameras, ID card scanners, locked doors and biometrics are just a few examples of what type of security?
+    - Physical Security systems, which should also be on their own segment.
+
+### Things I want to know more about
+How communications moving toward unique APIs in more commonly use SaaS platforms are used as an attack surface, why it is becoming more common and how to prevent attacks.
