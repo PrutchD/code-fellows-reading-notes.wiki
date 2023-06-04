@@ -61,3 +61,5 @@
 [Class 3 Network Segmentation](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-3-Network-Segmentation)
 
 [Class 4 Routing](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-4-Routing)
+
+[Class 5 VPN Tunnel](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-5-VPN-Tunnel)
