@@ -56,10 +56,12 @@
 
 [Class 1 - Network Traffic Analysis with Wireshark](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-1-Network-Traffic-Analysis-with-Wireshark)
 
-[Class 2 Network Scanning with NMAP](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-2-Network-Scanning-with-NMAP)
+[Class 2 - Network Scanning with NMAP](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-2-Network-Scanning-with-NMAP)
 
-[Class 3 Network Segmentation](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-3-Network-Segmentation)
+[Class 3 - Network Segmentation](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-3-Network-Segmentation)
 
-[Class 4 Routing](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-4-Routing)
+[Class 4 - Routing](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-4-Routing)
 
-[Class 5 VPN Tunnel](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-5-VPN-Tunnel)
+[Class 5 - VPN Tunnel](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-5-VPN-Tunnel)
+
+[Class 6 - Network Address Translation](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-6-Network-Address-Translation)
