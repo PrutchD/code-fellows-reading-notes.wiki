@@ -65,3 +65,5 @@
 [Class 5 - VPN Tunnel](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-5-VPN-Tunnel)
 
 [Class 6 - Network Address Translation](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-6-Network-Address-Translation)
+
+[Class 7 - Web Server Deployment](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-7-Web-Server-Deployment)
