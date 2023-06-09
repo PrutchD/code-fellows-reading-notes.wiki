@@ -11,4 +11,4 @@ A VPC is a private cloud contained within a public cloud. It is a private space 
     - Disadvantages: Configuration, management and monitoring complexity; higher cost than standard cloud hosting.
 
 ### Things I want to know more about
-More about the differences between VPC Peering and TRansit Gateway.
+More about the differences between VPC Peering and Transit Gateway.
