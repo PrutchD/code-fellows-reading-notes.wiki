@@ -71,3 +71,5 @@
 [Class 8 - RADIUS Authentication](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-8-RADIUS-Authentication)
 
 [Class 9 - Traffic Mirroring](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-9-Traffic-Mirroring)
+
+[Class 10 - VPC](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-10-VPC)
