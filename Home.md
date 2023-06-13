@@ -73,3 +73,5 @@
 [Class 9 - Traffic Mirroring](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-9-Traffic-Mirroring)
 
 [Class 10 - VPC](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-10-VPC)
+
+[Class 11 - VPC](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-11-Windows-Server)
