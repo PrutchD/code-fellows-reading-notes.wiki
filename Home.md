@@ -75,3 +75,5 @@
 [Class 10 - VPC](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-10-VPC)
 
 [Class 11 - Windows Server](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-11-Windows-Server)
+
+[Class 12 - Domain Controller](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-12-Domain-Controller)
