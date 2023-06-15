@@ -3,7 +3,7 @@ Group policy allows for a wide variety of settings used to control working exvir
 GPs can increase the security of user computers and protect them from internal and external threats.
 
 1. What role does Group Policy play in Windows Active Directory?
-    -  
+    -  Allows administrator to implement configurations for users and computers.
 2. Name and describe different ways GPOs can benefit security.
     - Password Policy can require length and complexity standards.
     - Health Checking can deploy system updates and patches to ensure a healthy environment that is up to date against latest threats. 
