@@ -1,3 +1,5 @@
+Diversity is an important part of life. Diversity brings different perspectives, knowledge and creativity. Putting all of these aspects together in a cooperative and collaborative environment would benefit any organization in reaching larger more diverse users/customers.
+
 1. What occurred during the same time as the beginning of the decline of women in computer science?
     - Personal Computers started showing up more in US homes.
 2. Why does it matter that males had been playing on computers growing up?
