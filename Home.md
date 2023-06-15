@@ -79,3 +79,5 @@
 [Class 12 - Domain Controller](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-12-Domain-Controller)
 
 [Class 13 - Active Directory](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-13-Active-Directory)
+
+[Class 14 - Group Policy](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-14-Group-Policy)
