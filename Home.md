@@ -81,3 +81,5 @@
 [Class 13 - Active Directory](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-13-Active-Directory)
 
 [Class 14 - Group Policy](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-14-Group-Policy)
+
+[Class 14.1 - Diversity & Inclusion in the Tech Industry](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-14.1-Diversity-&-Inclusion-in-the-Tech-Industry)
