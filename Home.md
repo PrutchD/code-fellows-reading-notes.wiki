@@ -86,3 +86,4 @@
 
 ## Ops 401
 
+[Prep: Growth Mindset](https://github.com/PrutchD/code-fellows-reading-notes/wiki/prep-growth-mindset)
