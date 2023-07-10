@@ -89,3 +89,5 @@
 [Prep: Growth Mindset](https://github.com/PrutchD/code-fellows-reading-notes/wiki/prep-growth-mindset)
 
 [Class 1 - Strategic Policy Development](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-1-Strategic-Policy-Development)
+
+[Class 2 - Cloud Security Principles and Frameworks](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-2-Cloud-Security-Principles-and-Frameworks)
