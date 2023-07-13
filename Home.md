@@ -93,3 +93,5 @@
 [Class 2 - Cloud Security Principles and Frameworks](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-2-Cloud-Security-Principles-and-Frameworks)
 
 [Class 3 - Cyber Risk Analysis](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-3-Cyber-Risk-Analysis)
+
+[Class 4 - Systems Hardening with CIS Standards](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-4-Systems-Hardening-with-CIS-Standards)
