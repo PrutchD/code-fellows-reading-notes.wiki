@@ -26,4 +26,4 @@
         - Enables measurable progress and improvement in security posture.
 
 ### Things I want to know more about
-Dig more into the actual best practices themselves, well depper than this overview of what they are.
+Dig more into the actual best practices themselves, well deeper than this overview of what they are.
