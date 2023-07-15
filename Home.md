@@ -95,3 +95,5 @@
 [Class 3 - Cyber Risk Analysis](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-3-Cyber-Risk-Analysis)
 
 [Class 4 - Systems Hardening with CIS Standards](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-4-Systems-Hardening-with-CIS-Standards)
+
+[Class 6  - Data file encryption](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-6-Data-file-encryption.md)
