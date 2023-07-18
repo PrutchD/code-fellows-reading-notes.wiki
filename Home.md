@@ -97,3 +97,4 @@
 [Class 4 - Systems Hardening with CIS Standards](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-4-Systems-Hardening-with-CIS-Standards)
 
 [Class 6  - Data file encryption](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-6-Data-file-encryption)
+[Class 7 - Protecting Data at Rest with Device Encryption](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-7-Protecting-Data-at-Rest-with-Device-Encryption)
