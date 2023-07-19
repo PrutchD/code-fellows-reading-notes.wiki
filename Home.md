@@ -101,3 +101,5 @@
 [Class 7 - Protecting Data at Rest with Device Encryption](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-7-Protecting-Data-at-Rest-with-Device-Encryption)
 
 [Class 8 - Data Loss Prevention and Data Classification](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-8-Data-Loss-Prevention-and-Data-Classification)
+
+[Class 9  - Public Key Infrastructure](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-9-Public-Key-Infrastructure)
