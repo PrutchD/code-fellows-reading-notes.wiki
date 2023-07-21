@@ -102,4 +102,6 @@
 
 [Class 8 - Data Loss Prevention and Data Classification](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-8-Data-Loss-Prevention-and-Data-Classification)
 
-[Class 9  - Public Key Infrastructure](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-9-Public-Key-Infrastructure)
+[Class 9 - Public Key Infrastructure](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-9-Public-Key-Infrastructure)
+
+[Class 11 - Setting up Splunk SIEM](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-11-Setting-up-Splunk-SIEM)
