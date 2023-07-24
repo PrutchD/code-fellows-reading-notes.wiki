@@ -105,3 +105,5 @@
 [Class 9 - Public Key Infrastructure](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-9-Public-Key-Infrastructure)
 
 [Class 11 - Setting up Splunk SIEM](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-11-Setting-up-Splunk-SIEM)
+
+[Class 12 - Log Analysis with Splunk](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-12-Log-Analysis-with-Splunk)
