@@ -107,3 +107,5 @@
 [Class 11 - Setting up Splunk SIEM](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-11-Setting-up-Splunk-SIEM)
 
 [Class 12 - Log Analysis with Splunk](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-12-Log-Analysis-with-Splunk)
+
+[Class 13 - Reconstructing a Cloud Attack with Splunk](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-13-Reconstructing-a-Cloud-Attack-with-Splunk)
