@@ -109,3 +109,5 @@
 [Class 12 - Log Analysis with Splunk](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-12-Log-Analysis-with-Splunk)
 
 [Class 13 - Reconstructing a Cloud Attack with Splunk](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-13-Reconstructing-a-Cloud-Attack-with-Splunk)
+
+[Class 14 - Intrusion Detection and Prevention Systems (IDS/IPS)](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-14-Intrusion-Detection-and-Prevention-Systems)
