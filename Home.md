@@ -113,3 +113,5 @@
 [Class 14 - Intrusion Detection and Prevention Systems (IDS/IPS)](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-14-Intrusion-Detection-and-Prevention-Systems)
 
 [Class 16 - Cloud Identity and Access Management (IAM) with AWS](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-16-Cloud-Identity-and-Access-Management-(IAM)-with-AWS)
+
+[Class 17 - Cloud Network Security](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-17-Cloud-Network-Security)
