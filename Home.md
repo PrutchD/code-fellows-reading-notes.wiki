@@ -115,3 +115,5 @@
 [Class 16 - Cloud Identity and Access Management (IAM) with AWS](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-16-Cloud-Identity-and-Access-Management-(IAM)-with-AWS)
 
 [Class 17 - Cloud Network Security](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-17-Cloud-Network-Security)
+
+[Class 18 - Logging and Monitoring](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-18-Logging-and-Monitoring)
