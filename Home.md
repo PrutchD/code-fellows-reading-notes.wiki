@@ -117,3 +117,5 @@
 [Class 17 - Cloud Network Security](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-17-Cloud-Network-Security)
 
 [Class 18 - Logging and Monitoring](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-18-Logging-and-Monitoring)
+
+[Class 19 - Cloud Detective Controls](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-19-Cloud-Detective-Controls)
