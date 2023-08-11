@@ -119,3 +119,5 @@
 [Class 18 - Logging and Monitoring](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-18-Logging-and-Monitoring)
 
 [Class 19 - Cloud Detective Controls](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-19-Cloud-Detective-Controls)
+
+[Class 26 - Remote Code Execution](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-26-Remote-Code-Execution)
