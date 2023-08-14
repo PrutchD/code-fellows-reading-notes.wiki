@@ -121,3 +121,5 @@
 [Class 19 - Cloud Detective Controls](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-19-Cloud-Detective-Controls)
 
 [Class 26 - Remote Code Execution](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-26-Remote-Code-Execution)
+
+[Class 27 - Persistence](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-27-Persistence)
