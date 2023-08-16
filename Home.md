@@ -125,3 +125,5 @@
 [Class 27 - Persistence](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-27-Persistence)
 
 [Class 28 - Log Clearing](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-28-Log-Clearing)
+
+[Class 29 - Modeling a Web Application](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-29-Modeling-a-Web-Application)
