@@ -127,3 +127,5 @@
 [Class 28 - Log Clearing](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-28-Log-Clearing)
 
 [Class 29 - Modeling a Web Application](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-29-Modeling-a-Web-Application)
+
+[Class 31 - Malware Detection with YARA Rules](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-31-Malware-Detection-with-YARA-Rules)
