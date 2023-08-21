@@ -129,3 +129,5 @@
 [Class 29 - Modeling a Web Application](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-29-Modeling-a-Web-Application)
 
 [Class 31 - Malware Detection with YARA Rules](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-31-Malware-Detection-with-YARA-Rules)
+
+[Class 32 - Malware Traffic Analysis with Wireshark](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-32-Malware-Traffic-Analysis-with-Wireshark)
