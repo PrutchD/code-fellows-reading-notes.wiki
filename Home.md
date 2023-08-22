@@ -131,3 +131,5 @@
 [Class 31 - Malware Detection with YARA Rules](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-31-Malware-Detection-with-YARA-Rules)
 
 [Class 32 - Malware Traffic Analysis with Wireshark](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-32-Malware-Traffic-Analysis-with-Wireshark)
+
+[Class 33 - Threat Hunting with Security Onion](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-33-Threat-Hunting-with-Security-Onion)
