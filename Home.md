@@ -133,3 +133,5 @@
 [Class 32 - Malware Traffic Analysis with Wireshark](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-32-Malware-Traffic-Analysis-with-Wireshark)
 
 [Class 33 - Threat Hunting with Security Onion](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-33-Threat-Hunting-with-Security-Onion)
+
+[Class 34 - Forensics Investigation with Autopsy](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-34-Forensics-Investigation-with-Autopsy)
