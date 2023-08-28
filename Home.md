@@ -137,3 +137,5 @@
 [Class 34 - Forensics Investigation with Autopsy](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-34-Forensics-Investigation-with-Autopsy)
 
 [Class 36 - XSS with w3af and DVWA](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-36-XSS-with-w3af-and-DVWA)
+
+[Class 37 - Automated AppSec with ZAP](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-37-Automated-AppSec-with-ZAP)
