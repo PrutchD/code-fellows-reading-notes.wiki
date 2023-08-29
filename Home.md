@@ -139,3 +139,5 @@
 [Class 36 - XSS with w3af and DVWA](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-36-XSS-with-w3af-and-DVWA)
 
 [Class 37 - Automated AppSec with ZAP](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-37-Automated-AppSec-with-ZAP)
+
+[Class 38 - Attacking Juice Shop with Burp Suite](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-38-Attacking-Juice-Shop-with-Burp-Suite)
