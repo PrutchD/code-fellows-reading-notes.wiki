@@ -141,3 +141,5 @@
 [Class 37 - Automated AppSec with ZAP](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-37-Automated-AppSec-with-ZAP)
 
 [Class 38 - Attacking Juice Shop with Burp Suite](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-38-Attacking-Juice-Shop-with-Burp-Suite)
+
+[Class 39 - SQLi with Burp Suite, WebGoat](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-39-SQLi-with-Burp-Suite-WebGoat)
