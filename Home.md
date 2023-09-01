@@ -143,3 +143,5 @@
 [Class 38 - Attacking Juice Shop with Burp Suite](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-38-Attacking-Juice-Shop-with-Burp-Suite)
 
 [Class 39 - SQLi with Burp Suite, WebGoat](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-39-SQLi-with-Burp-Suite-WebGoat)
+
+[Class 41 - Reconnaissance](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-41-Reconnaissance)
