@@ -145,3 +145,5 @@
 [Class 39 - SQLi with Burp Suite, WebGoat](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-39-SQLi-with-Burp-Suite-WebGoat)
 
 [Class 41 - Reconnaissance](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-41-Reconnaissance)
+
+[Class 42 - Pass the Hash with Mimikatz](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-42-Pass-the-Hash-with-Mimikatz)
