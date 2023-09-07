@@ -149,3 +149,5 @@
 [Class 42 - Pass the Hash with Mimikatz](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-42-Pass-the-Hash-with-Mimikatz)
 
 [Class 43 - Sniffing and Evasion](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-43-Sniffing-and-Evasion)
+
+[Class 44 - Exploitation with Metasploit](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-44-Exploitation-with-Metasploit)
