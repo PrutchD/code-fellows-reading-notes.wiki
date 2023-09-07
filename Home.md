@@ -152,4 +152,4 @@
 
 [Class 44 - Exploitation with Metasploit](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-44-Exploitation-with-Metasploit)
 
-[Class 45 - CAP Materials tag image](https://github.com/PrutchD/code-fellows-reading-notes/wiki/CAP_Materials_tag_image)
+[Class 45 - CAP Materials tag image](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class%E2%80%9045%E2%80%90CAP_Materials_tag_image)
