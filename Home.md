@@ -151,3 +151,5 @@
 [Class 43 - Sniffing and Evasion](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-43-Sniffing-and-Evasion)
 
 [Class 44 - Exploitation with Metasploit](https://github.com/PrutchD/code-fellows-reading-notes/wiki/Class-44-Exploitation-with-Metasploit)
+
+[Class 45 - CAP Materials tag image](https://github.com/PrutchD/code-fellows-reading-notes/wiki/CAP_Materials_tag_image)
